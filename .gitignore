@@ -1,0 +1,17 @@
+# data (not redistributed)
+ml_model/
+*.wav
+
+# training outputs
+integration_package*/
+*.npy
+*.keras
+*.h5
+*.tflite
+X_val.npy
+y_val.npy
+
+# python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,5 @@
+numpy
+tensorflow>=2.13
+librosa
+soundfile
+scikit-learn
