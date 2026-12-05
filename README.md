@@ -162,11 +162,3 @@ Edge AI / TinyML:
 - Feature-type comparison (MFCC vs Log-Mel) and MVP-compatible model changes.
 - Profiling scripts for EFR32xG26 with MLTK.
 
-## Team
-- Võ Quang Vinh – end-device hardware and firmware.
-- Nguyễn Bá Duy – Edge AI / TinyML (this repository).
-- Nguyễn Đăng Doanh – gateway and backend.
-- Nguyễn Ngọc Huyền Trang – dashboard and data.
-
-## License
-[Choose one: MIT, or "All rights reserved. For reference only."]
